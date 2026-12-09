@@ -1,5 +1,12 @@
 # 5G Self-Healing SON with Reinforcement Learning (v3)
 
+<a href="https://colab.research.google.com/github/Mhmd-sh3rawy/RL-SON/blob/main/notebooks/Colab_Live_GUI_Demo.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+
+<a href="https://mahmoudalaa12.github.io/RL-SON/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-10b981?style=flat&logo=github" alt="Live Demo"/></a>
+
+<a href="https://github.com/Mhmd-sh3rawy/RL-SON/actions/workflows/tests.yml"><img src="https://github.com/Mhmd-sh3rawy/RL-SON/actions/workflows/tests.yml/badge.svg" alt="Pytest Suite"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+
 A closed-loop outage-compensation controller for a 3-site × 3-sector 5G network. A random
 forest **fault detector** turns measured KPIs into a per-cell control mask, a **PPO** agent
 chooses transmit power and antenna tilt for the surviving cells, and an optional
@@ -112,6 +119,15 @@ action.
 
 ---
 
+## Interactive Live NOC GUI
+
+Run the interactive 5G NOC dashboard locally with FastAPI:
+
+    pip install fastapi "uvicorn[standard]"
+    uvicorn gui.backend.app:app --host 127.0.0.1 --port 7860
+
+Or launch directly from the browser using the **Live Demo** (GitHub Pages) or **Open in Colab** badges at the top of this page.
+
 ## Reproduce on Windows (PowerShell)
 
 ```powershell
@@ -163,9 +179,11 @@ RL-SON/
 ├─ results/tables/                # every table as .csv + .md (incl. final_*)
 ├─ results/figures/               # every plot as PNG
 ├─ results/runs/                  # run logs, incl. phase_r_final.txt
-├─ notebooks/                     # thin read-only presentation notebook
+├─ gui/                           # FastAPI Live NOC dashboard (port 7860)
+├─ site/                          # standalone GitHub Pages web bundle
+├─ notebooks/                     # presentation & Colab live GUI demo notebooks
 ├─ archive/original_notebooks/    # untouched v1 originals
-└─ tests/                         # pytest suite (65 tests)
+└─ tests/                         # pytest suite (84 tests)
 ```
 
 ---
@@ -188,7 +206,8 @@ RL-SON/
 
 
 
-sha3rawy & Ezzat
+**Authors:** Mahmoud Alaa, sha3rawy, Ezzat, El-Mohamady & El-Attar
 Full report: [`docs/REPORT.md`](docs/REPORT.md). Viva preparation:
 [`docs/VIVA_QA.md`](docs/VIVA_QA.md). Slides:
 [`docs/presentation_outline.md`](docs/presentation_outline.md).
+Live GUI Demo Guide: [`docs/GUI_DEMO_GUIDE.md`](docs/GUI_DEMO_GUIDE.md). Contributing: [`CONTRIBUTING.md`](CONTRIBUTING.md).

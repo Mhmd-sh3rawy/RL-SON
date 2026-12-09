@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "RL-SON: Closed-Loop 5G Self-Healing with Reinforcement Learning"
+message: "If you use this software or its benchmarks, please cite it as below."
+type: software
+authors:
+  - family-names: "Alaa"
+    given-names: "Mahmoud"
+  - family-names: "El-Shaerawy"
+    given-names: "Mohamed"
+  - family-names: "Ezzat"
+  - family-names: "El-Mohamady"
+  - family-names: "El-Attar"
+repository-code: "https://github.com/Mhmd-sh3rawy/RL-SON"
+url: "https://mahmoudalaa12.github.io/RL-SON/"
+keywords:
+  - 5G
+  - Self-Organizing Networks
+  - Reinforcement Learning
+  - PPO
+  - Sionna
+  - Cell Outage Compensation
