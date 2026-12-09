@@ -2,6 +2,8 @@
 
 <a href="https://colab.research.google.com/github/Mhmd-sh3rawy/RL-SON/blob/main/notebooks/Colab_Live_GUI_Demo.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
 
+<a href="https://mhmd-sh3rawy.github.io/RL-SON/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-10b981?style=flat&logo=github" alt="Live Demo"/></a>
+
 A closed-loop outage-compensation controller for a 3-site × 3-sector 5G network. A random
 forest **fault detector** turns measured KPIs into a per-cell control mask, a **PPO** agent
 chooses transmit power and antenna tilt for the surviving cells, and an optional
