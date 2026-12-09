@@ -116,6 +116,15 @@ action.
 
 ---
 
+## Interactive Live NOC GUI
+
+Run the interactive 5G NOC dashboard locally with FastAPI:
+
+    pip install fastapi "uvicorn[standard]"
+    uvicorn gui.backend.app:app --host 127.0.0.1 --port 7860
+
+Or launch directly from the browser using the **Live Demo** (GitHub Pages) or **Open in Colab** badges at the top of this page.
+
 ## Reproduce on Windows (PowerShell)
 
 ```powershell
