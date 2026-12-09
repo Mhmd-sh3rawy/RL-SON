@@ -207,3 +207,4 @@ sha3rawy & Ezzat
 Full report: [`docs/REPORT.md`](docs/REPORT.md). Viva preparation:
 [`docs/VIVA_QA.md`](docs/VIVA_QA.md). Slides:
 [`docs/presentation_outline.md`](docs/presentation_outline.md).
+Live GUI Demo Guide: [`docs/GUI_DEMO_GUIDE.md`](docs/GUI_DEMO_GUIDE.md). Contributing: [`CONTRIBUTING.md`](CONTRIBUTING.md).
