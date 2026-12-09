@@ -167,9 +167,11 @@ RL-SON/
 ├─ results/tables/                # every table as .csv + .md (incl. final_*)
 ├─ results/figures/               # every plot as PNG
 ├─ results/runs/                  # run logs, incl. phase_r_final.txt
-├─ notebooks/                     # thin read-only presentation notebook
+├─ gui/                           # FastAPI Live NOC dashboard (port 7860)
+├─ site/                          # standalone GitHub Pages web bundle
+├─ notebooks/                     # presentation & Colab live GUI demo notebooks
 ├─ archive/original_notebooks/    # untouched v1 originals
-└─ tests/                         # pytest suite (65 tests)
+└─ tests/                         # pytest suite (84 tests)
 ```
 
 ---
