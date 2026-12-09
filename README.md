@@ -203,7 +203,7 @@ RL-SON/
 
 
 
-sha3rawy & Ezzat
+**Authors:** Mahmoud Alaa, sha3rawy, Ezzat, El-Mohamady & El-Attar
 Full report: [`docs/REPORT.md`](docs/REPORT.md). Viva preparation:
 [`docs/VIVA_QA.md`](docs/VIVA_QA.md). Slides:
 [`docs/presentation_outline.md`](docs/presentation_outline.md).
