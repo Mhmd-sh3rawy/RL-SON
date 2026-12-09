@@ -4,6 +4,9 @@
 
 <a href="https://mahmoudalaa12.github.io/RL-SON/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-10b981?style=flat&logo=github" alt="Live Demo"/></a>
 
+[[https://github.com/Mhmd-sh3rawy/RL-SON/actions/workflows/tests.yml/badge.svg]](https://github.com/Mhmd-sh3rawy/RL-SON/actions/workflows/tests.yml)
+[[https://img.shields.io/badge/License-MIT-yellow.svg]](LICENSE)
+
 A closed-loop outage-compensation controller for a 3-site × 3-sector 5G network. A random
 forest **fault detector** turns measured KPIs into a per-cell control mask, a **PPO** agent
 chooses transmit power and antenna tilt for the surviving cells, and an optional
